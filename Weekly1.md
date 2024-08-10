@@ -8,7 +8,7 @@
   
   1. Start Deliverable 1
   2. Creation of 12 functional requirements
-  3. Finish the remaining diagrams (Entity)
+  3. Finish the remaining diagrams (Domain model)
 
 ## To improve
 
