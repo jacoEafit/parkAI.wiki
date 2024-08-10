@@ -10,8 +10,8 @@
 ## 1. Weekly meetings
 
 * 1.   [Weekly 1: 26/07/2024](https://github.com/jacoEafit/pi1/wiki/Weekly1)  
-* 2.   [Weekly 2: 02/08/2024](https://github.com/jacoEafit/pi1/wiki#)    
-* 3.   [Weekly 3: 09/08/2024](https://github.com/jacoEafit/pi1/wiki#)   
+* 2.   [Weekly 2: 02/08/2024](https://github.com/jacoEafit/pi1/wiki/Weekly2)    
+* 3.   [Weekly 3: 09/08/2024](https://github.com/jacoEafit/pi1/wiki/Weekly3)
 * 4.   [Weekly 4:](https://github.com/jacoEafit/pi1/wiki#)  
 * 5.   [Weekly 5:](https://github.com/jacoEafit/pi1/wiki#)  
 * 6.   [Weekly 6:](https://github.com/jacoEafit/pi1/wiki#)  
