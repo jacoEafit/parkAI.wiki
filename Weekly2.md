@@ -1,7 +1,7 @@
 ## Last week activities
 
   1. Started deliverable 1 (introduction)
-  2. Finished Entity diagram
+  2. Finished Domain model
 
 ## Week objectives
 
