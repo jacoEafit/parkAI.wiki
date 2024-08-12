@@ -36,3 +36,18 @@ Every software product is only a part of the entire project. By connecting them 
 * Build a secure, fast and reliable app that can be used in big scale
 
 ## 1.3. Product overview
+
+### 1.3.1. Product perspective
+
+
+### 1.3.2. Product functions
+The app will:
+
+* Register users and create a login for every user registered
+* Let registered users link one or various cars, they can modify, add or eliminate this info later
+* Let registered users submit payment methods
+* Identify the car by its license plate, send the info to the webpage and link the vehicle to the user to make the payment
+* Count the time the car stayed in the parking, and from this calculate the fee 
+* Identify empty spaces and display them in the webpage
+
+
