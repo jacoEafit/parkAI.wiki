@@ -136,6 +136,33 @@ API is the acronym for Application Programming Interface. It is a contract that 
 ### HTTP:
 Hypertext Transfer Protocol (HTTP) is a protocol designed to transfer information on the World Wide Web
 
+# 2.References
+
+### Input
+
+- **Parking Space Request:** Users will submit a request through the mobile or web application to check for available parking spaces. This input will include parameters such as the user's location on campus and preferred parking lot.
+
+- **Reservation Request:** Users may input a request to reserve a parking space. This will require information such as the desired time, duration of parking, and the specific lot where they wish to park.
+
+- **Vehicle Detection Input:** Camera devices installed in the parking lots will continuously capture images to detect the presence of vehicles in parking spaces. This input will be processed by the AI to determine whether a space is occupied or available.
+
+- **User Authentication Input:** When users log into the system, they will provide credentials such as username and password. This information will be validated against the stored data in the system’s database.
+
+- **Admin Configuration Input:** Administrators will input data to configure and manage the parking system. This may include setting parking fees, managing user roles, and configuring AI detection thresholds.
+
+### Output
+
+- **Parking Availability Output:** The system will provide real-time data on available parking spaces. This output will be displayed on a map interface within the mobile or web application, highlighting open and occupied spots.
+
+- **Reservation Confirmation Output:** After a user successfully reserves a parking space, the system will generate a confirmation message. This output may include details such as the parking space number, reservation time, and a QR code for easy check-in.
+
+- **Vehicle Detection Output:** The AI system will output the status of each parking space (occupied or available) based on the input from the camera devices. This information will be updated in real-time and reflected on the user’s interface.
+
+- **User Notification Output:** Upon certain actions, such as a successful login or reservation, the system will output notifications to the user. For instance, messages like “You have successfully reserved your parking space” will be displayed.
+
+- **Admin Reports Output:** The system will generate reports for administrators based on parking space usage, user activity, and other metrics. These outputs can be in the form of charts, graphs, or tabular data, and will be used to optimize parking management.
+
+
 ## 3.4. Performance requirements
 
 * PF–01 The webpage shall respond to user POST requests in less than 2 seconds.
