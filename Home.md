@@ -34,12 +34,12 @@
 
 # Activities
 
-1. [Team Members](https://github.com/jacoEafit/pi1/wiki#)
+1. [Team Members](https://github.com/jacoEafit/parkAI/wiki/TeamMembers)
 2. [Product Vision](https://github.com/jacoEafit/pi1/wiki#)
 3. [Information Gathering](https://github.com/jacoEafit/pi1/wiki#)
 4. [Project References](https://github.com/jacoEafit/pi1/wiki#)
 5. [Functional Requirements](https://github.com/jacoEafit/pi1/wiki#)
-6. [Domain Model](https://github.com/jacoEafit/pi1/wiki#)
+6. [Domain Model](https://github.com/jacoEafit/parkAI/wiki/DomainModel)
 7. [Elevator Pitch](https://github.com/jacoEafit/pi1/wiki#)
 8. [High Level Diagram](https://github.com/jacoEafit/pi1/wiki#)
 9. [UI Kit Activity](https://github.com/jacoEafit/pi1/wiki#)
