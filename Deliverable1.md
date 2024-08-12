@@ -444,3 +444,9 @@ To ensure the security, integrity, and proper deployment of the parking space mo
 
 ## 3.6. Design constraints
 The app must be compatible with the existing camera hardware installed in the parking areas, which may have specific resolution and frame rate limitations. Additionally, the AI algorithms must be optimized to run efficiently on the available processing power, whether on local devices or cloud servers, without causing significant delays or requiring excessive computational resources.
+
+# 4. Video
+
+For a detailed overview of the parking space monitoring system, you can watch the following video:
+
+[Parking Space Monitoring System Overview](https://youtu.be/LfTKArAy4KI)
