@@ -412,6 +412,19 @@ To ensure the security, integrity, and proper deployment of the parking space mo
 
 **FR20:** The system must offer predictive analytics, forecasting parking space availability based on historical data with at least 80% accuracy.
 
+## 3.3. Usability Requirements
+
+**UR01:** The system user interface should respond to user inputs within 5 seconds to ensure a smooth and efficient user experience.
+
+**UR02:** The parking space availability map shall have an intuitive and visually clear design, allowing users to easily identify open spaces and their locations.
+
+**UR03:** The mobile app interface must be user-friendly, with key functions (e.g., space reservation, notifications) easily accessible within 2 taps.
+
+**UR04:** The system interface should be fully responsive and display well on both mobile devices and desktop computers.
+
+**UR05:** The mobile and web application must be compatible with major operating systems and browsers, including Android, iOS, Chrome, Safari, and Edge.
+
+
 
 ## 3.4. Performance requirements
 
