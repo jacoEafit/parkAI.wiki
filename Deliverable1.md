@@ -136,7 +136,7 @@ API is the acronym for Application Programming Interface. It is a contract that 
 ### HTTP:
 Hypertext Transfer Protocol (HTTP) is a protocol designed to transfer information on the World Wide Web
 
-# 2.References
+# 2. References
 
 ## Sample input/output formats
 
@@ -232,7 +232,7 @@ To ensure the security, integrity, and proper deployment of the parking space mo
 
 - **Recovery Procedures:** Detailed recovery procedures will be provided, guiding administrators in restoring the system from backups in case of data loss or corruption. This will include Python-based scripts for data restoration and system recovery.
 
-# 3.Specific Requirements
+# 3. Specific Requirements
 
 ## 3.4. Performance requirements
 
