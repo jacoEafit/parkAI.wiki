@@ -370,6 +370,48 @@ To ensure the security, integrity, and proper deployment of the parking space mo
 **Command Formats:** Response to report request.  
 **End Messages:** “Report generated” or error message if report generation fails.  
 
+## 3.2. Functional requirements
+
+**FR01:** The system shall detect available parking spaces in real-time with an accuracy of at least 95%.
+
+**FR02:** The system shall provide real-time updates on available parking spaces to users through a mobile app within 2 seconds.
+
+**FR03:** The system shall recognize vehicle presence in parking spaces using camera devices with at least 90% accuracy.
+
+**FR04:** After the user makes a parking request, the system shall notify users of the nearest available parking space.
+
+**FR05:** The system shall support a capacity of monitoring at least 50 parking spaces simultaneously.
+
+**FR06:** The system shall be able to generate automated billing and payment processing for parking fees within 5 seconds after a user exits the parking lot.
+
+**FR07:** The system shall be able to detect and differentiate between parked vehicles and other objects with an accuracy of at least 90%.
+
+**FR08:** The system should provide alerts for unauthorized parking or violations within 10 seconds of detection.
+
+**FR09:** The system should be able to integrate with the university's existing security system for seamless monitoring and response.
+
+**FR10:** The system should store and process parking data securely, ensuring data integrity and user privacy.
+
+**FR11:** The system should provide a visual map of the parking lot, highlighting available and occupied spaces in real-time.
+
+**FR12:** The system should support multi-language interfaces, offering at least 3 languages (e.g., English, Spanish, French).
+
+**FR13:** The system should be capable of operating 24/7 without interruption, with automatic failover mechanisms in place.
+
+**FR14:** The system must be scalable to add additional parking lots or spaces with minimal configuration changes.
+
+**FR15:** The system must provide administrators with the ability to manually override parking space assignments in case of emergencies.
+
+**FR16:** The system must allow visitors to select their desired parking duration before arriving.
+
+**FR17:** The system must notify users of their parking duration and send reminders 10 minutes before their parking time expires.
+
+**FR18:** The system must track and display the average parking search time for users.
+
+**FR19:** The system must generate reports on parking space usage trends daily, with the option to view weekly and monthly trends as well.
+
+**FR20:** The system must offer predictive analytics, forecasting parking space availability based on historical data with at least 80% accuracy.
+
 
 ## 3.4. Performance requirements
 
