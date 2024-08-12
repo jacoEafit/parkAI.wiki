@@ -1,1 +1,2 @@
 # Product Vision:
+It is a product for clients who need to automatize the process of payment and disponibility in their parking lots . It is called parkai and its a webpage that uses computer vision for extracting information from images, such as license plates of cars and empty cells, allowing a total systematization. Unlike for having to search for where to park or making the payment process manually, our product saves money and users time
