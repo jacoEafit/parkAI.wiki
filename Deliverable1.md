@@ -11,6 +11,7 @@ parkAI is a project created to ease parking lot management and usage. This allow
    They can add, modify or eliminate a vehicle if it no longer belongs to them. Cars should only have 1 user linked.
    * 1.2. **Empty spaces display:** Using the information that cameras with AI vision provide about the empty and occupied spaces, this product will be 
    able to display them in the webpage to show the users where they can park
-   * 1.3. **Payment:** 
+   * 1.3. **Payment:** Users will be able to pay their fee by submitting payment methods. The app will automatically count their time in the car parking 
+   and will charge the fee to their payment method
 
 2. **License plate detector:** The license plates will be read by implementing AI vision in cameras that will be ubicated in the entries and exits of the parking lot, this software
