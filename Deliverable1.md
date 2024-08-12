@@ -110,6 +110,8 @@ The app will:
 ### 1.3.3. User characteristics
 
 The users could be:
-* Parking lot owners as admins of the app, as they need to manage their 
+
+* Parking lot owners as admins of the app. because they need to manage their businesses, and our app can help them with that
+* Car owners as users. When they enter a parking lot that uses our app they become users of it
 
 
