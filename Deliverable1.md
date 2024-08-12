@@ -126,5 +126,5 @@ The users could be:
 * h) _Quality requirements:_ ParkAI will try to achieve 100% reliability. Because we are using money in our transactions the search for high quality, responsive and reliable software will never stop, but we need to understand that we are no experts and might fail sometimes.
 * i) _Criticality of the application:_ parkAI must be in a very stable version for it to be released, managing money and transactions needs a tested, high quality software
 * j) _Safety and security considerations:_ Security measures for transactions will be implemented, we need to assure that the transactions will happen correctly and only when they need to happen. We don't want unexpected charge, as well as charges not happening
-
+* k) _Physical/mental considerations:_ We want an easy use app, so we will try to make as accessible as possible for everyone. We also want a trusted application, so people can feel tranquil knowing their payment methods are in good hands 
 
