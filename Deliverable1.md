@@ -93,6 +93,9 @@ Every software product is only a part of the entire project. By connecting them 
 
 ### 1.3.1. Product perspective
 
+ParkAI is a web application designed to assist university students in finding available parking spaces on campus. The system leverages artificial vision technology to detect empty parking spots in real-time and provides this information through a user-friendly web interface.
+
+Developed using the Django framework, the application incorporates TensorFlow for implementing AI models that recognize empty parking spaces. This integration addresses the challenge of identifying available parking spots efficiently.
 
 ### 1.3.2. Product functions
 The app will:
