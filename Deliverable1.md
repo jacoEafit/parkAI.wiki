@@ -128,3 +128,10 @@ The users could be:
 * j) _Safety and security considerations:_ Security measures for transactions will be implemented, we need to assure that the transactions will happen correctly and only when they need to happen. We don't want unexpected charge, as well as charges not happening
 * k) _Physical/mental considerations:_ We want an easy use app, so we will try to make as accessible as possible for everyone. We also want a trusted application, so people can feel tranquil knowing their payment methods are in good hands 
 
+## 1.4. Definitions
+
+### APIs: 
+API is the acronym for Application Programming Interface. It is a contract that defines how can two apps communicate with each other
+
+### HTTP:
+Hypertext Transfer Protocol (HTTP) is a protocol designed to transfer information on the World Wide Web
