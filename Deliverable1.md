@@ -135,3 +135,22 @@ API is the acronym for Application Programming Interface. It is a contract that 
 
 ### HTTP:
 Hypertext Transfer Protocol (HTTP) is a protocol designed to transfer information on the World Wide Web
+
+## 3.4. Performance requirements
+
+* PF–01 The webpage shall respond to user POST requests in less than 2 seconds.
+* PF–02 The webpage must be available and operational 99.9% of time during university operating hours, from 6:00 am to 10:00 pm. 
+* PF–03 The system must update the availability of parking spots every 30 seconds to ensure that users have access to the most current information.
+* PF–04 The system must be able to handle up to 200 concurrent users without a degradation in performance, ensuring that all users can access the app and its features smoothly even during peak times.
+* PF–05 The system must load the main dashboard and parking availability screen within 1 second for 95% of users to ensure a fast and efficient user experience.
+
+## 3.5. Logical database requirements
+
+* The database must ensure that all data entered is accurate and consistent. This includes enforcing constraints such as primary keys, foreign keys, and unique constraints to maintain data integrity. 
+* The database must implement robust security measures to protect sensitive user information, including encryption, and access controls. 
+* The database must support regular backups and have a recovery plan in place to prevent data loss in case of system failures or other disasters.
+* The database must support data migration processes to allow for easy updates, scaling, or transitioning to new systems without data loss or significant downtime.
+* The database must ensure high availability, with minimal downtime, to provide continuous access to data.
+
+## 3.6. Design constraints
+The app must be compatible with the existing camera hardware installed in the parking areas, which may have specific resolution and frame rate limitations. Additionally, the AI algorithms must be optimized to run efficiently on the available processing power, whether on local devices or cloud servers, without causing significant delays or requiring excessive computational resources.
