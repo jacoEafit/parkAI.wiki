@@ -138,6 +138,8 @@ Hypertext Transfer Protocol (HTTP) is a protocol designed to transfer informatio
 
 # 2.References
 
+## Sample input/output formats
+
 ### Input
 
 - **Parking Space Request:** Users will submit a request through the mobile or web application to check for available parking spaces. This input will include parameters such as the user's location on campus and preferred parking lot.
@@ -176,6 +178,59 @@ Project requirements will be specified using the Mazo and Jaramillo template, wi
 - **DR:** Database Requirements
 - **CR:** Design Constraints
 
+## Problems to Solve
+
+The parking space monitoring system addresses several critical issues faced by the university community related to parking management.
+
+1. **Difficulty in Finding Available Parking Spaces:** One of the most significant problems on campus is the time-consuming and often frustrating process of finding an available parking space. Students, faculty, and visitors often spend a considerable amount of time driving around parking lots in search of open spaces, leading to increased stress and wasted time. The system solves this problem by providing real-time information on available parking spots through a user-friendly mobile and web application. Users can check the availability of spaces in different lots before arriving, significantly reducing the time spent searching for parking.
+
+2. **Traffic Congestion within Campus Parking Lots:** The search for parking contributes to unnecessary traffic congestion within campus parking lots, particularly during peak hours. This congestion not only delays drivers but also poses safety risks, especially for pedestrians. By enabling users to quickly locate and reserve parking spaces, the system helps to alleviate traffic congestion, promoting smoother traffic flow and a safer campus environment.
+
+3. **Inefficient Use of Parking Resources:** Without a system to monitor and manage parking space usage, some areas of the campus may remain underutilized, while others are overcrowded. This imbalance leads to inefficient use of available parking resources. The monitoring system will provide administrators with data-driven insights into parking space utilization, allowing them to optimize the allocation of spaces, adjust parking policies, and improve overall parking management strategies.
+
+4. **Environmental Impact of Vehicle Emissions:** The extended time spent driving around in search of parking not only frustrates users but also contributes to unnecessary vehicle emissions. This environmental impact is a growing concern, particularly in efforts to promote sustainability on campus. By reducing the time needed to find a parking spot, the system helps to lower vehicle emissions, supporting the university’s environmental sustainability goals.
+
+5. **Lack of Real-time Data for Decision-making:** Administrators currently lack real-time data on parking occupancy and trends, making it challenging to make informed decisions about parking management, future expansions, or policy changes. The system provides continuous monitoring and data collection, offering administrators up-to-date information on parking lot usage. This data can be used to make evidence-based decisions, improving the efficiency and effectiveness of parking management.
+
+6. **Inconvenience in Reserving Parking Spaces:** For special events or daily use, users may need to reserve parking spaces in advance, but the current manual or informal processes can be unreliable and inconvenient. The system introduces a streamlined reservation process that allows users to reserve parking spaces through the app, with confirmations and reminders sent directly to their devices. This feature adds convenience and ensures that parking spaces are available when needed.
+
+7. **Inadequate Reporting and Analytics Tools for Administrators:** Administrators often struggle with the lack of comprehensive tools to analyze parking data and generate reports that can guide policy decisions. The system will include advanced reporting and analytics tools that provide detailed insights into parking patterns, user behavior, and revenue generation. These tools will empower administrators to make data-driven decisions that enhance the overall efficiency of campus parking management.
+
+8. **User Frustration and Poor Parking Experience:** The cumulative effect of the issues mentioned above leads to a poor parking experience for users, causing frustration and dissatisfaction. By addressing these problems, the system aims to enhance the overall parking experience on campus, making it more efficient, predictable, and user-friendly. This improvement in user experience is expected to increase satisfaction among students, faculty, and visitors.
+
+## Special Packaging Instructions for the Code and Media
+
+To ensure the security, integrity, and proper deployment of the parking space monitoring system developed with Python, specific packaging instructions must be followed for the code and media. These instructions are essential for meeting security standards, facilitating export, and ensuring smooth initial loading and operation of the system.
+
+### Security Requirements
+
+- **Code Encryption:** The Python codebase will be packaged with encryption to protect against unauthorized access and tampering. Sensitive data, such as user credentials and API keys, will be managed using environment variables and secure storage solutions.
+
+- **Access Control:** The code repository on GitHub will have restricted access, granted only to authorized personnel. Multi-factor authentication (MFA) will be enabled for all contributors to enhance security.
+
+- **Security Audits:** Regular security audits and code reviews will be conducted on the Python code to identify and address vulnerabilities before deployment.
+
+### Export Requirements
+
+- **Localization:** If the system is to be exported to other institutions or regions, the packaging must include documentation and configuration files that facilitate localization and adaptation of the Python code to meet specific legal and operational requirements of the target area.
+
+- **Dependencies Compliance:** All third-party Python libraries and dependencies included in the system must comply with export regulations and licensing agreements. Dependency management will be handled using a `requirements.txt` file to ensure compatibility and compliance.
+
+### Initial Loading Instructions
+
+- **Installation Scripts:** The initial loading package will include detailed installation scripts, written in Python, to guide administrators through the setup process. These scripts will automate the installation of Python packages and dependencies, as well as configuration of the Django environment.
+
+- **Database Setup:** Pre-configured database schemas and initial data sets will be included. Python migration scripts and setup instructions will be provided to ensure proper database initialization using Django’s ORM.
+
+- **API Integration:** Instructions for integrating the AI APIs into the Python-based system will be included, covering configuration, authentication, and usage of the APIs within the Django framework.
+
+- **Frontend Configuration:** The package will also contain setup instructions for the frontend components (HTML, CSS, JavaScript), along with integration points for the Python backend.
+
+### Backup and Recovery Procedures
+
+- **Automated Backups:** The packaging will include Python scripts and documentation for setting up automated backups of the system’s database and configurations. These backups will be securely stored to ensure data integrity and availability.
+
+- **Recovery Procedures:** Detailed recovery procedures will be provided, guiding administrators in restoring the system from backups in case of data loss or corruption. This will include Python-based scripts for data restoration and system recovery.
 
 
 ## 3.4. Performance requirements
