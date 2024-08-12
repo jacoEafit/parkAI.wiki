@@ -114,4 +114,10 @@ The users could be:
 * Parking lot owners as admins of the app. because they need to manage their businesses, and our app can help them with that
 * Car owners as users. When they enter a parking lot that uses our app they become users of it
 
+### 1.3.4. Limitations
+
+* a) _Regulatory policies:_ parkAI will comply with colombian laws on personal information (Law 1581 de 2012) to ensure legality
+* b) _Hardware limitations:_ parkAI should run smoothly on relatively modern devices. If the user uses the app on older devices / software versions, the app may not work as expected
+* c) _Interfaces to other applications:_ parkAI will use some APIs to communicate with external AI's, if anything goes wrong with this external AI's the program might experience some troubles. 
+
 
