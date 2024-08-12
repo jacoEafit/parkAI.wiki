@@ -36,5 +36,5 @@
 
 1. [Team Members](https://github.com/jacoEafit/parkAI/wiki/TeamMembers)
 2. [Domain Model](https://github.com/jacoEafit/parkAI/wiki/DomainModel)
-3. [Product Vision Board](https://github.com/jacoEafit/parkAI/wiki/ProductVisionBoard)
-4. [Product Vision](https://github.com/jacoEafit/parkAI/wiki/ProductVision)
+3. [Product Vision](https://github.com/jacoEafit/parkAI/wiki/ProductVision)
+4. [Product Vision Board](https://github.com/jacoEafit/parkAI/wiki/ProductVisionBoard)
