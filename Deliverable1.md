@@ -232,6 +232,7 @@ To ensure the security, integrity, and proper deployment of the parking space mo
 
 - **Recovery Procedures:** Detailed recovery procedures will be provided, guiding administrators in restoring the system from backups in case of data loss or corruption. This will include Python-based scripts for data restoration and system recovery.
 
+# 3.Specific Requirements
 
 ## 3.4. Performance requirements
 
