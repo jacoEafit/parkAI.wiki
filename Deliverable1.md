@@ -234,6 +234,143 @@ To ensure the security, integrity, and proper deployment of the parking space mo
 
 # 3. Specific Requirements
 
+## 3.1. External Interfaces
+
+### Inputs
+
+**Name of Item:** Parking Space Request  
+**Description of Purpose:** To request information on available parking spaces in a specified area.  
+**Source of Input:** User input via mobile or web application.  
+**Valid Range/Accuracy/Tolerance:** The request must specify a valid campus location; accuracy should be within 10 meters.  
+**Units of Measure:** Location coordinates (latitude, longitude).  
+**Timing:** Real-time processing.  
+**Relationships to Other Inputs/Outputs:** This input drives the query to the backend system and influences the available parking spaces output.  
+**Screen Formats/Organization:** Map interface with selectable parking lots.  
+**Window Formats/Organization:** Single input field or dropdown for selecting location.  
+**Data Formats:** JSON format with location coordinates.  
+**Command Formats:** GET request to the API endpoint.  
+**End Messages:** Confirmation of request received or error message if location is invalid.  
+
+**Name of Item:** Reservation Request  
+**Description of Purpose:** To reserve a parking space for a specified time and duration.  
+**Source of Input:** User input via mobile or web application.  
+**Valid Range/Accuracy/Tolerance:** Must specify a valid parking space and reservation time; time accuracy to the nearest minute.  
+**Units of Measure:** Date and time (24-hour format).  
+**Timing:** Real-time processing with immediate confirmation.  
+**Relationships to Other Inputs/Outputs:** Affects reservation confirmation output and updates parking availability.  
+**Screen Formats/Organization:** Form with fields for time and parking space selection.  
+**Window Formats/Organization:** Reservation form with date and time picker.  
+**Data Formats:** JSON format with reservation details.  
+**Command Formats:** POST request to the API endpoint.  
+**End Messages:** Reservation confirmation or error message if space is unavailable.  
+
+**Name of Item:** Vehicle Detection Input  
+**Description of Purpose:** To detect vehicle presence in parking spaces using camera images.  
+**Source of Input:** Camera devices installed in parking lots.  
+**Valid Range/Accuracy/Tolerance:** Detection accuracy should be at least 95% for distinguishing between occupied and available spaces.  
+**Units of Measure:** None (binary detection - occupied/available).  
+**Timing:** Real-time processing with updates every few seconds.  
+**Relationships to Other Inputs/Outputs:** Updates parking space availability output.  
+**Screen Formats/Organization:** No direct user interface; used for backend processing.  
+**Window Formats/Organization:** N/A  
+**Data Formats:** Image files (JPG/PNG) processed by the AI system.  
+**Command Formats:** Image upload to the AI processing endpoint.  
+**End Messages:** Status update indicating space availability.  
+
+**Name of Item:** User Authentication Input  
+**Description of Purpose:** To authenticate users accessing the system.  
+**Source of Input:** User credentials via login form.  
+**Valid Range/Accuracy/Tolerance:** Passwords must meet security criteria; authentication accuracy should be 100%.  
+**Units of Measure:** None (credentials validation).  
+**Timing:** Login processing within 4 seconds.  
+**Relationships to Other Inputs/Outputs:** Influences access to user features and reservation functionalities.  
+**Screen Formats/Organization:** Login form with fields for username and password.  
+**Window Formats/Organization:** Separate login window.  
+**Data Formats:** JSON format with user credentials.  
+**Command Formats:** POST request to authentication endpoint.  
+**End Messages:** Success message for successful login or error message for invalid credentials.  
+
+**Name of Item:** Admin Configuration Input  
+**Description of Purpose:** To manage and configure parking system settings.  
+**Source of Input:** Admin interface for configuration.  
+**Valid Range/Accuracy/Tolerance:** Configuration options should be validated against system requirements.  
+**Units of Measure:** None (configuration settings).  
+**Timing:** Configuration changes reflected within 2 seconds.  
+**Relationships to Other Inputs/Outputs:** Affects overall system operation and reporting outputs.  
+**Screen Formats/Organization:** Admin dashboard with configuration options.  
+**Window Formats/Organization:** Configuration form with input fields for settings.  
+**Data Formats:** JSON format for configuration parameters.  
+**Command Formats:** POST request to configuration endpoint.  
+**End Messages:** Confirmation of configuration changes or error message if invalid settings.  
+
+### Outputs
+
+**Name of Item:** Parking Availability Output  
+**Description of Purpose:** To display real-time data on available parking spaces.  
+**Destination of Output:** User interface on mobile or web application.  
+**Valid Range/Accuracy/Tolerance:** Data should be updated in real-time with accuracy within 10 meters.  
+**Units of Measure:** Number of available spaces.  
+**Timing:** Real-time update within 5 seconds.  
+**Relationships to Other Inputs/Outputs:** Generated from parking space requests and vehicle detection inputs.  
+**Screen Formats/Organization:** Map interface highlighting available and occupied spaces.  
+**Window Formats/Organization:** Dynamic map with markers for parking spaces.  
+**Data Formats:** JSON format with availability details.  
+**Command Formats:** Response to GET request.  
+**End Messages:** Updates on space availability or error messages if unable to retrieve data.  
+
+**Name of Item:** Reservation Confirmation Output  
+**Description of Purpose:** To confirm a parking space reservation to the user.  
+**Destination of Output:** User interface on mobile or web application.  
+**Valid Range/Accuracy/Tolerance:** Confirmation should match the reservation details.  
+**Units of Measure:** None (text confirmation).  
+**Timing:** Confirmation provided within 5 seconds of reservation request.  
+**Relationships to Other Inputs/Outputs:** Based on reservation requests.  
+**Screen Formats/Organization:** Confirmation message displayed on the interface.  
+**Window Formats/Organization:** Popup or notification window.  
+**Data Formats:** JSON format with reservation details.  
+**Command Formats:** Response to POST request.  
+**End Messages:** “Reservation successful” or error message if reservation fails.  
+
+**Name of Item:** Vehicle Detection Output  
+**Description of Purpose:** To update the status of parking spaces as occupied or available.  
+**Destination of Output:** Backend database and user interface.  
+**Valid Range/Accuracy/Tolerance:** Detection accuracy of 95%.  
+**Units of Measure:** None (binary status).  
+**Timing:** Real-time update with processing every few seconds.  
+**Relationships to Other Inputs/Outputs:** Affects parking availability output.  
+**Screen Formats/Organization:** No direct user interface; used for backend processing.  
+**Window Formats/Organization:** N/A  
+**Data Formats:** Binary or JSON format indicating space status.  
+**Command Formats:** Response from AI processing endpoint.  
+**End Messages:** Status update indicating space occupancy.  
+
+**Name of Item:** User Notification Output  
+**Description of Purpose:** To notify users of system actions such as successful login or reservation.  
+**Destination of Output:** User interface on mobile or web application.  
+**Valid Range/Accuracy/Tolerance:** Notifications should be accurate and timely.  
+**Units of Measure:** None (textual notifications).  
+**Timing:** Notification displayed within 2 seconds of action completion.  
+**Relationships to Other Inputs/Outputs:** Generated based on user actions and system responses.  
+**Screen Formats/Organization:** Notification banner or popup.  
+**Window Formats/Organization:** Alert or message window.  
+**Data Formats:** Textual data in JSON format.  
+**Command Formats:** Response to system events.  
+**End Messages:** “Login successful” or “Reservation confirmed” messages.  
+
+**Name of Item:** Admin Reports Output  
+**Description of Purpose:** To provide administrators with reports on parking usage and system performance.  
+**Destination of Output:** Admin dashboard or report interface.  
+**Valid Range/Accuracy/Tolerance:** Reports should be accurate and reflect real-time data.  
+**Units of Measure:** Various (e.g., number of spaces, usage statistics).  
+**Timing:** Reports generated and updated within 10 seconds.  
+**Relationships to Other Inputs/Outputs:** Based on system data and user interactions.  
+**Screen Formats/Organization:** Dashboard with charts, graphs, or tables.  
+**Window Formats/Organization:** Separate report window or tab.  
+**Data Formats:** JSON format for report data; graphical formats (PNG, SVG) for charts.  
+**Command Formats:** Response to report request.  
+**End Messages:** “Report generated” or error message if report generation fails.  
+
+
 ## 3.4. Performance requirements
 
 * PF–01 The webpage shall respond to user POST requests in less than 2 seconds.
