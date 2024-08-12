@@ -119,5 +119,12 @@ The users could be:
 * a) _Regulatory policies:_ parkAI will comply with colombian laws on personal information (Law 1581 de 2012) to ensure legality
 * b) _Hardware limitations:_ parkAI should run smoothly on relatively modern devices. If the user uses the app on older devices / software versions, the app may not work as expected
 * c) _Interfaces to other applications:_ parkAI will use some APIs to communicate with external AI's, if anything goes wrong with this external AI's the program might experience some troubles. 
+* d) _Parallel operation:_ As the app could be used by a lot of people at the same time, the server could experience troubles managing all these requests, affecting the service of parkAI
+* e) _Audit functions:_ parkAI will try to save all transactions to have a registry of them for legal reasons, but this can be affected by the database capacity
+* f) _Control functions:_ Error messages and warnings will be implemented in monetary and database transactions to prevent troubles with them
+* g) _Signal handshake protocols:_ HTTP protocol shall be used to ensure the quality of the webpage. The protocol for communicating with the cameras will be decided later.
+* h) _Quality requirements:_ ParkAI will try to achieve 100% reliability. Because we are using money in our transactions the search for high quality, responsive and reliable software will never stop, but we need to understand that we are no experts and might fail sometimes.
+* i) _Criticality of the application:_ parkAI must be in a very stable version for it to be released, managing money and transactions needs a tested, high quality software
+* j) _Safety and security considerations:_ Security measures for transactions will be implemented, we need to assure that the transactions will happen correctly and only when they need to happen. We don't want unexpected charge, as well as charges not happening
 
 
