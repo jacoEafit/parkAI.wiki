@@ -162,6 +162,21 @@ Hypertext Transfer Protocol (HTTP) is a protocol designed to transfer informatio
 
 - **Admin Reports Output:** The system will generate reports for administrators based on parking space usage, user activity, and other metrics. These outputs can be in the form of charts, graphs, or tabular data, and will be used to optimize parking management.
 
+## Background Information
+
+The parking space monitoring system will be developed using Django as the primary backend framework, with MySQL serving as the database management system. The project will integrate AI APIs to enable real-time detection of available parking spaces through camera devices, enhancing the system’s accuracy and efficiency. For the frontend, HTML, CSS, and JavaScript will be utilized to create a user-friendly interface accessible via both mobile and web applications. The project codebase will be maintained on GitHub, ensuring version control and collaboration among team members.
+
+This project will be initially deployed as a Minimum Viable Product (MVP), meaning that not all functionalities and requirements outlined in the SRS will necessarily be implemented in the first iteration. The MVP will focus on core features such as real-time parking space detection, user reservations, and basic reporting capabilities.
+
+Project requirements will be specified using the Mazo and Jaramillo template, with prioritization guided by the MoSCoW technique. The abbreviations for the requirements categories are as follows:
+
+- **FR:** Functional Requirements
+- **PR:** Performance Requirements
+- **UR:** Usability Requirements
+- **DR:** Database Requirements
+- **CR:** Design Constraints
+
+
 
 ## 3.4. Performance requirements
 
