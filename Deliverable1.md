@@ -18,3 +18,7 @@ parkAI is a project created to ease parking lot management and usage. This allow
 2. **License plate detector:** The license plates will be read by implementing AI vision in cameras that will be ubicated in the entries and exits of the parking lot
 
 3. **Empty space detector:** Empty spaces should be identified by an algorithm that will take the information from cameras located in different areas from the parking lot
+
+#### Software Application
+
+Every software product is only a part of the entire project. By connecting them the software will be able to manage parking lots, this will be done by registering users and their vehicles. First the user will enter some information, then it can register at least one valid payment method, and finally he can link a vehicle; this information can be later modified. By using cameras the app should identify the license plate and send it to the webpage, from there the owner of the vehicle (user) shall be identified; then, when the vehicle exits the parking lot and the fee will be charged to the user´s payment method. Should also be able to identify the empty spaces with the cameras and with the algorithm that will be used for this task
