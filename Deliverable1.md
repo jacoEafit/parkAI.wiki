@@ -38,60 +38,6 @@ Every software product is only a part of the entire project. By connecting them 
 ## 1.3. Product overview
 
 ### 1.3.1. Product perspective
-ParkAI is a web application designed to assist university students in finding available parking spaces on campus. The system leverages artificial vision technology to detect empty parking spots in real-time and provides this information through a user-friendly web interface.
-
-Developed using the Django framework, the application incorporates TensorFlow for implementing AI models that recognize empty parking spaces. This integration addresses the challenge of identifying available parking spots efficiently.
-
-### 1.3.2. Product functions
-The app will:
-
-* Register users and create a login for every user registered
-* Let registered users link one or various cars, they can modify, add or eliminate this info later
-* Let registered users submit payment methods
-* Identify the car by its license plate, send the info to the webpage and link the vehicle to the user to make the payment
-* Count the time the car stayed in the parking, and from this calculate the fee 
-* Identify empty spaces and display them in the webpage
-
-# 1. Introduction
-## 1.1 Purpose
-
-parkAI is a project created to ease parking lot management and usage. This allows administrators to have an easier time managing their car park as some tasks will be automatized by our application, and users will benefit from this automation as they only enter or exit the parking while our app counts their time, charges the money to their payment method and shows them the empty spaces
-
-## 1.2 Scope
-
-#### Software products
-1. _Web Page:_ This web page will connects all the processes of the application, such as user/vehicles management, empty spaces display and payment
-
-   * 1.1. _User / vehicles management:_ The user creation will be done through a login, and they shall be able to link a vehicle by its license plate.
-   They can add, modify or eliminate a vehicle if it no longer belongs to them. Cars should only have 1 user linked.
-   * 1.2. _Empty spaces display:_ Using the information that cameras with AI vision provide about the empty and occupied spaces, this product will be 
-   able to display them in the web page to show the users where they can park
-   * 1.3. _Payment:_ Users will be able to pay their fee by submitting payment methods. The app will automatically count their time in the car parking 
-   and will charge the fee to their payment method
-
-2. _License plate detector:_ The license plates will be read by implementing AI vision in cameras that will be ubicated in the entries and exits of the parking lot
-
-3. _Empty space detector:_ Empty spaces should be identified by an algorithm that will take the information from cameras located in different areas from the parking lot
-
-#### Software Application
-
-Every software product is only a part of the entire project. By connecting them the software will be able to manage parking lots, this will be done by registering users and their vehicles. First the user will enter some information, then it can register at least one valid payment method, and finally he can link a vehicle; this information can be later modified. By using cameras the app should identify the license plate and send it to the webpage, from there the owner of the vehicle (user) shall be identified; then, when the vehicle exits the parking lot and the fee will be charged to the user´s payment method. Should also be able to identify the empty spaces with the cameras and with the algorithm that will be used for this task
-
-#### Benefits
-
-* Helps parking lot users to have an easier experience
-* No people needed for this system to operate
-* The project will hold per every car parked using the app a little percentage of the paid fee
-* No tags / identifiers needed for the car, only the license plate
-* With the empty spaces identifier the user knows if there are any spaces available
-
-#### Goal
-
-* Build a secure, fast and reliable app that can be used in big scale
-
-## 1.3. Product overview
-
-### 1.3.1. Product perspective
 
 ParkAI is a web application designed to assist university students in finding available parking spaces on campus. The system leverages artificial vision technology to detect empty parking spots in real-time and provides this information through a user-friendly web interface.
 
