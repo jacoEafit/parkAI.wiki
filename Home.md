@@ -27,8 +27,8 @@
 
 ## 2. Retrospective
 
-* 1. [Retrospective 1](https://github.com/jacoEafit/pi1/wiki#)
-* 2. [Retrospective 2](https://github.com/jacoEafit/pi1/wiki#)
+* 1. [Retrospective 1](https://github.com/jacoEafit/parkAI/wiki/Retrospective1)
+* 2. [Retrospective 2](https://github.com/jacoEafit/parkAI/wiki/Retrospective2)
 * 3. [Retrospective 3](https://github.com/jacoEafit/pi1/wiki#)
 * 4. [Retrospective 4](https://github.com/jacoEafit/pi1/wiki#)
 
