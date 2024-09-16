@@ -9,11 +9,14 @@
 
 1. Work on the deliverable 2
 2. Continue working on the django project
+3. Prepare next week's presentation
+4. Do the elevator pitch
 
 ### To improve
 
 1. Work distribution
 2. Webpage routes
+3. Elevator pitch
 
 
 
@@ -31,6 +34,7 @@
 1. Do the home view
 2. Connect the AI model to the webpage
 3. Work on the deliverable 2
+4. Prepare next week's presentation
 
 ### To improve
 
@@ -52,6 +56,7 @@
 1. Work on the deliverable 2
 2. Finish the diagrams
 3. Continue working on the backlog
+4. Prepare next week's presentation
 
 ### To improve
 
