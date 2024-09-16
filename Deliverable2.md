@@ -6,8 +6,6 @@
 
 ## [1.3. Data model](https://github.com/jacoEafit/parkAI/wiki/DataModel)
 
-![data](https://github.com/user-attachments/assets/ccd94fd9-482a-47a2-b618-6e824ee42985)
-
 # 2. Mockups 
 
 ### Login wireframe
