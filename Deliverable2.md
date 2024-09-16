@@ -2,7 +2,7 @@
 
 ## 1.1. Deployment diagram
 
-![deployement](https://github.com/user-attachments/assets/b5afa793-b2e8-4dbb-be95-784be46a2bb2)
+![deployement2](https://github.com/user-attachments/assets/50525015-495b-442a-8fad-9f4229ac4bd1)
 
 # 1.2. Component diagram
 
