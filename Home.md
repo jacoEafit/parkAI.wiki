@@ -40,4 +40,4 @@
 4. [Product Vision Board](https://github.com/jacoEafit/parkAI/wiki/ProductVisionBoard)
 5. [Deployment diagram](https://github.com/jacoEafit/parkAI/wiki/DeploymentDiagram)
 6. [Component diagram](https://github.com/jacoEafit/parkAI/wiki/ComponentDiagram)
-7. [Data model](https://github.com/jacoEafit/parkAI/wiki/DataModel
+7. [Data model](https://github.com/jacoEafit/parkAI/wiki/DataModel)
