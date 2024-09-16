@@ -18,19 +18,19 @@
 
 ### User management wireframe
 
-![Captura de pantalla 2024-09-15 215036](https://github.com/user-attachments/assets/f2c12b2a-40a2-4760-a846-b8dcdcaa951a)
+![New Wireframe 1](https://github.com/user-attachments/assets/e3be3669-bdf7-4349-a267-47f8f5791f1a)
 
 ### Vehicle management wireframe
 
-![Captura de pantalla 2024-09-15 215142](https://github.com/user-attachments/assets/33b89a07-9c49-4861-8037-ebca2b1959f4)
+![New Wireframe 2](https://github.com/user-attachments/assets/0a0c7fd9-3808-4af1-a00b-52b412794ee6)
 
 ### Vehicle creation wireframe
 
-![Captura de pantalla 2024-09-15 215228](https://github.com/user-attachments/assets/d4e68297-5864-43b6-8637-f5cc810264c5)
+![New Wireframe 3](https://github.com/user-attachments/assets/e20f9424-105f-442f-84c2-70c6d0732bec)
 
 ### Vehicle edition wireframe
 
-![Captura de pantalla 2024-09-15 215255](https://github.com/user-attachments/assets/206b6927-1fb8-4d31-9756-68c9085ac093)
+![New Wireframe 4](https://github.com/user-attachments/assets/73a6de00-bfd9-4a60-a943-c62385ad2fc4)
 
 ### Home wireframe
 
