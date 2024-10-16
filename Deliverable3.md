@@ -17,4 +17,6 @@
 
 ![Uso del logo (1000 x 500 px)](https://github.com/user-attachments/assets/540010a2-146f-4e97-81b1-62839332edc0)
 
+# [3. Video](https://eafit.sharepoint.com/:v:/s/Section_ST0251_1690_2466-Equipo8/EUcoWJlSW_9MvLxC4mXukRwBDBrndGm7_TQFJtnlIE3SFA?e=BdlXHi&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
 
