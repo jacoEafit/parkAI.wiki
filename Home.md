@@ -18,7 +18,7 @@
 * 7.   [Weekly 7: 06/09/2024](https://github.com/jacoEafit/pi1/wiki/Weekly7)  
 * 8.   [Weekly 8: 13/09/2024](https://github.com/jacoEafit/pi1/wiki/Weekly8)  
 * 9.   [Weekly 9: 20/09/2024](https://github.com/jacoEafit/pi1/wiki/Weekly9)  
-* 10.  [Weekly 10:27/09/2024](https://github.com/jacoEafit/pi1/wiki#)  
+* 10.  [Weekly 10:27/09/2024](https://github.com/jacoEafit/pi1/wiki/Weekly10)  
 * 11.  [Weekly 11:04/10/2024](https://github.com/jacoEafit/pi1/wiki#)  
 * 12.  [Weekly 12:11/10/2024](https://github.com/jacoEafit/pi1/wiki#)  
 * 13.  [Weekly 13:](https://github.com/jacoEafit/pi1/wiki#)  
