@@ -2,7 +2,7 @@
 
 ## [1.1 Deployment diagram](https://github.com/jacoEafit/parkAI/wiki/DeploymentDiagram)
 ## [1.2. Component diagram](https://github.com/jacoEafit/parkAI/wiki/ComponentDiagram)
-## [1.3 Data model](https://github.com/jacoEafit/parkAI/wiki/ComponentDiagram)
+## [1.3 Data model](https://github.com/jacoEafit/parkAI/wiki/DataModel)
 
 # 2. Corporate image
 
