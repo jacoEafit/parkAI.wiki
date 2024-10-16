@@ -2,8 +2,8 @@
 
 1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/jacoEafit/pi1/wiki/Deliverable1)
 2. [Deliverable 2: Solution design and Functionality preview](https://github.com/jacoEafit/parkAI/wiki/Deliverable2)
-3. [Deliverable 3: MVP](https://github.com/jacoEafit/pi1/wiki#)
-4. [Deliverable 4: MVP + documentation](https://github.com/jacoEafit/pi1/wiki#)
+3. [Deliverable 3: MVP](https://github.com/jacoEafit/parkAI/wiki/Deliverable3)
+4. [Deliverable 4: MVP + documentation](https://github.com/jacoEafit/parkAI/wiki/Deliverable4)
 
 # Reports
 
