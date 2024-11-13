@@ -29,6 +29,7 @@
 
 # 2. Infographic
 
+![Infografía Park AI](https://github.com/user-attachments/assets/6ecff1e2-3518-459a-ad4e-48dc29d9ab7d)
 
 
 # 3. System Design
