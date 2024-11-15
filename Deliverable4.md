@@ -81,6 +81,6 @@ Weekly Meetings : [Weekly Meetings](https://github.com/jacoEafit/parkAI/wiki)
 
 ## 8.3 Retrospective 
 
-Restrospective : Link restrospective
+Restrospective : [Retrospective4](https://github.com/jacoEafit/parkAI/wiki/Retrospective4)
 
 
