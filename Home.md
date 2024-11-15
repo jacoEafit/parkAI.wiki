@@ -22,7 +22,7 @@
 * 11.  [Weekly 11:04/10/2024](https://github.com/jacoEafit/pi1/wiki/Weekly11)  
 * 12.  [Weekly 12:11/10/2024](https://github.com/jacoEafit/pi1/wiki/Weekly12)  
 * 13.  [Weekly 13:18/10/2024](https://github.com/jacoEafit/pi1/wiki/Weekly13)  
-* 14.  [Weekly 14:](https://github.com/jacoEafit/pi1/wiki#)  
+* 14.  [Weekly 14:25/10/2024](https://github.com/jacoEafit/pi1/wiki/Weekly14)  
 * 15.  [Weekly 15:](https://github.com/jacoEafit/pi1/wiki#)  
 
 ## 2. Retrospective
