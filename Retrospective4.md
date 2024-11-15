@@ -1,20 +1,20 @@
 # What should we continue doing?
 
 * Working together as a team
-* Having weekly meetings every friday to assess the project's process
-* Providing regular feedback to team members
-* Distributing the django project's views and tasks
-* Working on the code
+* Consolidate new objectives to achieve or existing ones to improve in case we want to scale the project
+* Joining creative force to add innovative features to the project or projects in general
+* Improving our skills and ways of working in technological projects
+* Prioritizing the experiences of people who interact with our projects
 
 # What should we start doing?
 
-* Pay more attention to the backlog 
-* Work with venv
-* Learn how to manage merge on github / git
+* Project ourselves towards the scalability and commercialization of the project 
+* Review our errors as a team and improve our performance under the scrum methodology
+* Create ideas for new projects in a more robust way
 
 # What should we stop doing?
 
 * Leaving everything until the last minute
 * Procrastinating
-* Ignoring the backlog
-* Changing something without notifying the group
+* Improve all communication gaps within the team
+* Making inequitable work distributions and implementing ideas without consulting the rest of the team
