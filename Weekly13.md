@@ -23,8 +23,8 @@
 
 ### Last week activities:
 
-1.Classification of functional zones
-2.Smooth operation of OCR Model
+1. Classification of functional zones
+2. Smooth operation of OCR Model
 
 ### Week objectives
 
