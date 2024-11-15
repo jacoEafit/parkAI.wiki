@@ -37,9 +37,9 @@
 
 ### Last week activities:
 
-1.Support in the implementation of the plate detection model
-2.Diagram correction
-3.Models for user and organization registration
+1. Support in the implementation of the plate detection model
+2. Diagram correction
+3. Models for user and organization registration
 
 ### Week objectives
 
