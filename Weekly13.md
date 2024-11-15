@@ -41,9 +41,9 @@
 
 ### Last week activities:
 
-1.Elevator Pitch
-2.Organization and final update of apps
-3.Completion of delivery 3
+1. Elevator Pitch
+2. Organization and final update of apps
+3. Completion of delivery 3
 
 ### Week objectives
 
