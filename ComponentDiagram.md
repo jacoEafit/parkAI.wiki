@@ -1,1 +1,1 @@
-![components](https://github.com/user-attachments/assets/522ca4d4-7cd2-4670-b044-824d83a5d441)
+![ComponentDiagramPARKAI (1)](https://github.com/user-attachments/assets/fe8e4b7d-a1f3-49f8-bfb9-74d2b6fccbf0)
