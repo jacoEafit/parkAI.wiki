@@ -2,18 +2,18 @@
 
 ### Last week activities:
 
-1. Corporate Image
-2. Requirements check
-
-### Week objectives
-
 1. Bug fixes in AI model
 2. Deployment diagram review
 3. Presentation planning
 
+### Week objectives
+ 
+1. Correction of app parking and user management
+
+
 ### To improve
 
-1. wiki update
+1. Login and registered users
 
 
 
@@ -23,13 +23,12 @@
 
 ### Last week activities:
 
-1. High-Level Diagram
-2. Creation of zone dynamics
+1.Classification of functional zones
+2.Smooth operation of OCR Model
 
 ### Week objectives
 
-1. Classification of functional zones
-2. Smooth operation of OCR Model
+1. Implementation of the first functional version of the AI ​​model for detecting empty spaces
 
 ### To improve
 
@@ -42,16 +41,16 @@
 
 ### Last week activities:
 
-1. Final Mission and Vision template
-2. Check Diagrams for Delivery 3 
-3. IA model proposals for Free parking spaces improvement
+1.Elevator Pitch
+2.Organization and final update of apps
+3.Completion of delivery 3
 
 ### Week objectives
 
-1. Elevator Pitch
-2. Organization and final update of apps
-3. Completion of delivery 3
+1. Support in the implementation of the plate detection model
+2. Diagram correction
+3. Models for user and organization registration
 
 ### To improve
 
-1. Alignment with the requirements established as objective
+1. Contributions to code
